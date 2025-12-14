@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML & CSS Blog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>My HTML & CSS Learning Blog</h1>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="examples.html">Examples</a>
+    <a href="blog.html">Blog</a>
+    <a href="gallery.html">Gallery</a>
+  </nav>
+</header>
+
+<main>
+  <section class="blog-section">
+    <article class="blog-post">
+      <h2>Getting Started with HTML</h2>
+      <p>HTML is the foundation of web development. Understanding the basic structure of a webpage is essential...</p>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;My First Page&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;&lt;h1&gt;Hello World!&lt;/h1&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    </article>
+
+    <article class="blog-post">
+      <h2>Styling with CSS</h2>
+      <p>CSS allows you to style your HTML elements. You can change colors, fonts, spacing, and layout...</p>
+      <pre><code>h1 { color: blue; font-family: Arial; }
+p { color: green; font-size: 16px; }</code></pre>
+    </article>
+
+    <article class="blog-post">
+      <h2>Using Lists</h2>
+      <p>Organize information with ordered (<code>&lt;ol&gt;</code>) or unordered (<code>&lt;ul&gt;</code>) lists...</p>
+      <pre><code>&lt;ul&gt;&lt;li&gt;Item 1&lt;/li&gt;&lt;/ul&gt;</code></pre>
+    </article>
+
+    <article class="blog-post">
+      <h2>Links and Images</h2>
+      <p>Links (<code>&lt;a&gt;</code>) and images (<code>&lt;img&gt;</code>) make your pages interactive and engaging...</p>
+      <pre><code>&lt;a href="https://www.example.com"&gt;Visit Example&lt;/a&gt;
+&lt;img src="images/picture.jpg" alt="Description"&gt;</code></pre>
+    </article>
+
+    <article class="blog-post">
+      <h2>CSS Box Model & Grid</h2>
+      <p>The box model controls spacing, borders, and padding. CSS Grid allows layouts side by side...</p>
+      <pre><code>div { margin:10px; padding:15px; border:2px solid black; }
+.container { display:grid; grid-template-columns:1fr 1fr; gap:10px; }</code></pre>
+    </article>
+
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 My HTML Resources</p>
+</footer>
+
+</body>
+</html>

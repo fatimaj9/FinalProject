@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Gallery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Code Gallery</h1>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="examples.html">Examples</a>
+    <a href="blog.html">Blog</a>
+    <a href="gallery.html">Gallery</a>
+  </nav>
+</header>
+
+<main>
+  <section class="gallery-section">
+    <h2>HTML & CSS Code Snippets</h2>
+    <div class="gallery-grid">
+      
+      <div class="gallery-card">
+        <img src="htmlnew.jpg" alt="HTML example snippet" class="popup-image">
+        <p>HTML page structure</p>
+      </div>
+
+      <div class="gallery-card">
+        <img src="htmlnew2.jpg" alt="CSS example snippet" class="popup-image">
+        <p>CSS colors and fonts</p>
+      </div>
+
+      <div class="gallery-card">
+        <img src="Foldersetup.jpg" alt="CSS grid layout snippet" class="popup-image">
+        <p>CSS Grid Layout</p>
+      </div>
+
+      <div class="gallery-card">
+        <img src="VScode.jpg" alt="CSS button snippet" class="popup-image">
+        <p>Styled Button Example</p>
+      </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- Lightbox Overlay -->
+<div id="lightbox" class="lightbox">
+  <span class="close">&times;</span>
+  <img class="lightbox-content" id="lightbox-img" alt="">
+  <p id="lightbox-caption"></p>
+</div>
+
+<script>
+  // Get elements
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const captionText = document.getElementById('lightbox-caption');
+  const images = document.querySelectorAll('.popup-image');
+  const closeBtn = document.querySelector('.close');
+
+  // Click image to open lightbox
+  images.forEach(img => {
+    img.addEventListener('click', () => {
+      lightbox.style.display = 'block';
+      lightboxImg.src = img.src;
+      captionText.innerText = img.alt;
+    });
+  });
+
+  // Close lightbox
+  closeBtn.addEventListener('click', () => {
+    lightbox.style.display = 'none';
+  });
+
+  // Close when clicking outside image
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) {
+      lightbox.style.display = 'none';
+    }
+  });
+</script>
+
+</body>
+</html>
